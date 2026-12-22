@@ -19,7 +19,13 @@
 .keys th{color:#9aa4bd;font-size:12px;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
 .keys td:first-child{color:#68efc7;font-weight:700;white-space:nowrap}
 .keys tr:last-child td{border-bottom:none}
+.fixes{margin-top:32px;border-top:1px solid #34394f;padding-top:26px}
+.fixes h3{margin:0 0 14px;font-size:20px}
+.fixes ul{margin:0;padding-left:20px;columns:2;column-gap:8%}
+.fixes li{color:#bcc4d8;margin:9px 0 0;break-inside:avoid}
+.fixes li::marker{color:#67eace}
 @media(max-width:900px){.controller{grid-template-columns:1fr;gap:32px}}
+@media(max-width:700px){.fixes ul{columns:1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head>
 <body id="top"><header><nav><a class="brand" href="#top"><svg viewBox="0 0 18 18" fill="#68efc7"><path d="M5 1h8v2h2v2h2v9h-2v2h-4v1H7v-3h5v-1h2V8h1V6h-2V4h-2V3H7v1H5v2H3v2h2v6H1V5h2V3h2zM13 8h2v5h-2z"/></svg>Zero to Hero</a><div class="links"><a href="#media">Gallery</a><a href="#about">Gameplay</a><a href="#controller">Controller</a><a href="#career">Career</a></div></nav></header>
@@ -39,7 +45,7 @@
 <h3>Meet the regulars</h3><p>Susan’s computer honks every time her manager talks. Dave’s “deleted internet” was a desktop shortcut. Now he’s applied for a job in IT. You’re doing the interview.</p></article>
 </div></section>
 <section class="section" id="controller"><h2>Controller support</h2>
-<p class="notice"><strong>Untested:</strong> controller support is new in v0.34.0 and hasn’t been fully tested yet — expect rough edges. Keyboard and mouse still work at any time.</p>
+<p class="notice"><strong>Untested:</strong> controller support was introduced in v0.34.0 and hasn’t been fully tested yet — expect rough edges. Keyboard and mouse still work at any time.</p>
 <div class="controller">
 <div><h3>What’s included</h3><ul>
 <li>Virtual mouse with adjustable sensitivity, precision movement and click-and-drag.</li>
@@ -59,7 +65,13 @@
 <tr><td>X</td><td>Agent profile</td></tr>
 <tr><td>Y</td><td>Ticket details</td></tr>
 <tr><td>LB / RB</td><td>Switch panels</td></tr>
-</tbody></table></div></div></section>
+</tbody></table></div></div>
+<div class="fixes"><h3>Fixed in v0.34.1</h3><ul>
+<li>Cursor remembers its position.</li>
+<li>Accidental mouse movement is filtered out.</li>
+<li>UI stays stable during queue refreshes and pop-ups.</li>
+<li>Added an Ignore mouse movement setting under View for handhelds.</li>
+</ul></div></section>
 <section class="section career" id="career"><div><h2>From agent to Head of IT</h2><p>Spend your first ten shifts on the phones. As Team Lead, you’ll juggle the entire queue and coach the people who answer it.</p><p>Make IT Manager and you’ll get a private office, a project budget and a say in who takes your old job. Earn your promotion to Senior IT Manager, pass your reviews and face the board for the top job.</p><a href="#media">Get the Windows playtest ↑</a></div><img src="storefront/Team-Lead-III-0.33.1.jpg" alt="Team Lead gameplay with live tickets, staff stress levels and the office floor"></section></main>
 <footer>IT-Support: Zero to Hero<a href="#top">Back to top ↑</a></footer>
 <dialog aria-label="Game gallery"><img alt=""><div><button aria-label="Previous">←</button><span></span><button aria-label="Next">→</button><button aria-label="Close">×</button></div></dialog>
